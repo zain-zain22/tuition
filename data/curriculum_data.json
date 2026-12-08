@@ -1,5 +1,5 @@
 {
-  "version": 1796614036228,
+  "version": 1796737236497,
   "classes": [
     {
       "id": "cls_1",
@@ -32,23 +32,33 @@
         "ch_mxcol08gakf",
         "ch_mxcpl8yq3b8"
       ]
+    },
+    {
+      "id": "cls_mxequlf5dh1",
+      "name": "class 3",
+      "subjects": [
+        {
+          "id": "sub_mxeqvuk59m6",
+          "name": "അഖാഈദ്",
+          "chapters": [
+            {
+              "id": "ch_mxeqwe2b64r",
+              "name": "Chapter full",
+              "hidden": false
+            }
+          ]
+        }
+      ],
+      "timetable": [
+        "ch_mxeqwe2b64r"
+      ]
     }
   ],
   "students": {
-    "ilfathul islam": {
-      "zain": {
-        "classId": "cls_mxcok69n3c6",
-        "status": {
-          "ch_mxcol08gakf": "locked"
-        }
-      }
-    },
-    "nooor": {
-      "sdfg": {
-        "classId": "cls_mxcok69n3c6",
-        "status": {
-          "ch_mxcol08gakf": "unlocked"
-        }
+    "Tuition": {
+      "Amana": {
+        "classId": "cls_mxequlf5dh1",
+        "status": {}
       }
     }
   }
